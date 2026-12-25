@@ -16,18 +16,18 @@
 
 <br/>
 
-## 🎓 About Me
+##  About Me
 
-- 💻 Software Engineering & Information Systems graduate — **Faculty of Sciences of Gabès (FSG), Tunisia**
-- 🎓 Currently pursuing a **Master's degree (M1) in Network & Information Systems Security** (Master Professionnel en Sécurité des Systèmes et des Réseaux Informatiques)
-- 🌱 Interested in **Software Engineering**, **Full-Stack Development**, **Cybersecurity**, and **DevOps**
-- 🔐 Currently sharpening my skills in **Cybersecurity** and **DevOps**
-- 🚀 Looking for opportunities to **learn**, **build meaningful projects**, and **grow professionally**
-- 🗣️ Working primarily in French, comfortable collaborating in English
+-  Software Engineering & Information Systems graduate — **Faculty of Sciences of Gabès (FSG), Tunisia**
+-  Currently pursuing a **Master's degree (M1) in Network & Information Systems Security** (Master Professionnel en Sécurité des Systèmes et des Réseaux Informatiques)
+-  Interested in **Software Engineering**, **Full-Stack Development**, **Cybersecurity**, and **DevOps**
+-  Currently sharpening my skills in **Cybersecurity** and **DevOps**
+-  Looking for opportunities to **learn**, **build meaningful projects**, and **grow professionally**
+-  Working primarily in French, comfortable collaborating in English
 
 <br/>
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 **Languages & Markup**
 
@@ -61,9 +61,9 @@
 
 <br/>
 
-## 🚀 Featured Projects
+##  Featured Projects
 
-### 🎓 [AcadFolio — Academic Portfolio Platform](https://github.com/dou2004)
+###  [AcadFolio — Academic Portfolio Platform](https://github.com/dou2004)
 A web-based portfolio management platform for teacher-researchers.
 - ⚛️ **React + Vite** front-end
 - 🟢 **Node.js + Express** back-end
